@@ -1,0 +1,4 @@
+﻿model,R2,RMSE_TL_m2,MAE_TL_m2,best_cv_log_RMSE,best_parameters
+LightGBM,0.09514004327093528,2084.45508355885,1290.6975790947533,0.7302923567236792,"{'model__num_leaves': 31, 'model__n_estimators': 150, 'model__min_child_samples': 5, 'model__max_depth': 3, 'model__learning_rate': 0.05}"
+XGBoost,0.015432119369506836,2174.3262174751976,1337.416748046875,0.7019364908337593,"{'model__subsample': 0.8, 'model__n_estimators': 150, 'model__max_depth': 4, 'model__learning_rate': 0.02, 'model__colsample_bytree': 0.8}"
+RandomForest,-0.07708160961821808,2274.186943399339,1439.81380349472,0.7007597301200164,"{'model__n_estimators': 200, 'model__min_samples_split': 2, 'model__min_samples_leaf': 1, 'model__max_features': 0.8, 'model__max_depth': 5}"

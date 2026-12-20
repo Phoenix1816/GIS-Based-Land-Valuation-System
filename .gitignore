@@ -1,0 +1,56 @@
+﻿# Private source data
+source_readonly/
+
+# Databases and raw listing data
+*.db
+*.sqlite
+*.sqlite3
+
+# Sensitive GIS data
+outputs/gis/
+outputs/features/
+outputs/raster/
+outputs/models/
+outputs/statistics/
+
+# QGIS projects may contain local paths
+outputs/maps/*.qgz
+
+# Public model results: exclude row-level predictions
+outputs/public/model_results/*_predictions.csv
+
+# Temporary and test data
+workspace/python/*.gpkg
+workspace/temp/
+workspace/qgis/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE and operating system
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Environment and credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Derived raster exports
+outputs/maps/*.tif
+
+# Private WebGIS application
+workspace/webgis/
+
+# GeoPackage datasets
+*.gpkg

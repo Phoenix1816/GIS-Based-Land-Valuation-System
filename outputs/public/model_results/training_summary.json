@@ -1,0 +1,37 @@
+﻿{
+    "total_records":  157,
+    "feature_count":  22,
+    "numeric_features":  [
+                             "area_m2",
+                             "latitude",
+                             "longitude",
+                             "parcel_alan_m2",
+                             "parcel_area_m2_calc",
+                             "parcel_declared_area_difference_pct",
+                             "parcel_geometry_area_difference_pct",
+                             "dist_nearest_road_m",
+                             "dist_major_road_m",
+                             "dist_transit_m",
+                             "dist_school_m",
+                             "dist_hospital_m",
+                             "dist_park_m",
+                             "dist_water_m"
+                         ],
+    "categorical_features":  [
+                                 "zoning_status",
+                                 "property_type",
+                                 "title_deed",
+                                 "neighborhood",
+                                 "parcel_nitelik",
+                                 "match_type",
+                                 "has_parcel_match",
+                                 "has_cadastral_record"
+                             ],
+    "block_size_meters":  1000,
+    "spatial_block_count":  123,
+    "train_records":  124,
+    "test_records":  33,
+    "best_model":  "LightGBM",
+    "target":  "unit_tl_m2",
+    "target_transform":  "log1p"
+}
