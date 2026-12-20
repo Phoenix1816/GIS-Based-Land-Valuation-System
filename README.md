@@ -3,6 +3,8 @@
 
 **A GIS-Based Spatial Decision Support System for Land Valuation**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25457880.svg)](https://doi.org/10.5281/zenodo.25457880)
+
 CME434 - Geographic Information Systems  
 Karabük University
 
