@@ -1,0 +1,55 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       32.88065,
+       39.74951
+      ],
+      [
+       32.88077,
+       39.74968
+      ],
+      [
+       32.8808,
+       39.74973
+      ],
+      [
+       32.88016,
+       39.7496
+      ],
+      [
+       32.8804,
+       39.74933
+      ],
+      [
+       32.88053,
+       39.74941
+      ],
+      [
+       32.88065,
+       39.74951
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "tur": "parsel",
+    "il": "Ankara",
+    "ilce": "Gölbaşı",
+    "mahalle": "Gerder",
+    "ada": "122630",
+    "parsel": "100",
+    "pafta": "I29-C-03-B-1",
+    "mevkii": "Köyönü",
+    "nitelik": "Bağ",
+    "alan_m2": 1148.3
+   }
+  }
+ ]
+}

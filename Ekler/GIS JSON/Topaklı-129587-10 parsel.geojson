@@ -1,0 +1,51 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       32.66723,
+       39.63669
+      ],
+      [
+       32.66728,
+       39.63766
+      ],
+      [
+       32.66609,
+       39.63762
+      ],
+      [
+       32.66584,
+       39.63716
+      ],
+      [
+       32.66591,
+       39.63654
+      ],
+      [
+       32.66723,
+       39.63669
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "tur": "parsel",
+    "il": "Ankara",
+    "ilce": "Gölbaşı",
+    "mahalle": "Topaklı",
+    "ada": "129587",
+    "parsel": "10",
+    "pafta": "I29-D-14-A-3",
+    "mevkii": "",
+    "nitelik": "Ham Toprak",
+    "alan_m2": 13015.23
+   }
+  }
+ ]
+}

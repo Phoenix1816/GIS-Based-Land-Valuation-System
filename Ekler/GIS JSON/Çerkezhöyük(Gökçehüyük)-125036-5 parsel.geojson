@@ -1,0 +1,51 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       32.75267,
+       39.67064
+      ],
+      [
+       32.75231,
+       39.67163
+      ],
+      [
+       32.75006,
+       39.67136
+      ],
+      [
+       32.75011,
+       39.67034
+      ],
+      [
+       32.75013,
+       39.67035
+      ],
+      [
+       32.75267,
+       39.67064
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "tur": "parsel",
+    "il": "Ankara",
+    "ilce": "Gölbaşı",
+    "mahalle": "Çerkezhöyük(Gökçehüyük)",
+    "ada": "125036",
+    "parsel": "5",
+    "pafta": "I29-C-06-D",
+    "mevkii": "",
+    "nitelik": "Tarla",
+    "alan_m2": 23497.78
+   }
+  }
+ ]
+}

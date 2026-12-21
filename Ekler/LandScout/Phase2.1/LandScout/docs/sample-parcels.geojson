@@ -1,0 +1,44 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "il": "İstanbul",
+    "ilce": "Sancaktepe",
+    "mahalle": "Yunus Emre Mahallesi",
+    "ada": 1234,
+    "parsel": 56,
+    "pafta": "ORNEK-PAFTA",
+    "tapu_alani": 9340
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       29.0,
+       41.0
+      ],
+      [
+       29.001,
+       41.0
+      ],
+      [
+       29.001,
+       41.001
+      ],
+      [
+       29.0,
+       41.001
+      ],
+      [
+       29.0,
+       41.0
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

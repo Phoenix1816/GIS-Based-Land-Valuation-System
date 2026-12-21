@@ -1,0 +1,47 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       32.60582,
+       39.53031
+      ],
+      [
+       32.60561,
+       39.53012
+      ],
+      [
+       32.60579,
+       39.53001
+      ],
+      [
+       32.606,
+       39.53019
+      ],
+      [
+       32.60582,
+       39.53031
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "tur": "parsel",
+    "il": "Ankara",
+    "ilce": "Gölbaşı",
+    "mahalle": "Oyaca (İmar)",
+    "ada": "395",
+    "parsel": "9",
+    "pafta": "",
+    "mevkii": "Zalim Pınar",
+    "nitelik": "Arsa",
+    "alan_m2": 544
+   }
+  }
+ ]
+}

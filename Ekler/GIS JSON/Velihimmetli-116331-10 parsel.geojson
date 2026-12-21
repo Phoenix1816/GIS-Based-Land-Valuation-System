@@ -1,0 +1,63 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       32.66284,
+       39.67203
+      ],
+      [
+       32.66431,
+       39.67226
+      ],
+      [
+       32.66439,
+       39.67228
+      ],
+      [
+       32.66405,
+       39.67286
+      ],
+      [
+       32.66378,
+       39.67284
+      ],
+      [
+       32.66313,
+       39.67276
+      ],
+      [
+       32.66264,
+       39.67271
+      ],
+      [
+       32.66277,
+       39.67227
+      ],
+      [
+       32.66284,
+       39.67203
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "tur": "parsel",
+    "il": "Ankara",
+    "ilce": "Gölbaşı",
+    "mahalle": "Velihimmetli",
+    "ada": "116331",
+    "parsel": "10",
+    "pafta": "I29-D-09-D",
+    "mevkii": "Bıçakcı",
+    "nitelik": "Tarla",
+    "alan_m2": 9400.71
+   }
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       32.66139,
+       39.63609
+      ],
+      [
+       32.66177,
+       39.6361
+      ],
+      [
+       32.66184,
+       39.6363
+      ],
+      [
+       32.66142,
+       39.63629
+      ],
+      [
+       32.66139,
+       39.63609
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "tur": "parsel",
+    "il": "Ankara",
+    "ilce": "Gölbaşı",
+    "mahalle": "Topaklı",
+    "ada": "129584",
+    "parsel": "14",
+    "pafta": "I29-D-14-A-4",
+    "mevkii": "",
+    "nitelik": "Tarla",
+    "alan_m2": 750.51
+   }
+  }
+ ]
+}

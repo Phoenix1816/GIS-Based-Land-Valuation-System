@@ -1,0 +1,59 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       32.90038,
+       39.74571
+      ],
+      [
+       32.90059,
+       39.74635
+      ],
+      [
+       32.89918,
+       39.74608
+      ],
+      [
+       32.89869,
+       39.74564
+      ],
+      [
+       32.89673,
+       39.74502
+      ],
+      [
+       32.89978,
+       39.744
+      ],
+      [
+       32.90172,
+       39.7448
+      ],
+      [
+       32.90038,
+       39.74571
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "tur": "parsel",
+    "il": "Ankara",
+    "ilce": "Gölbaşı",
+    "mahalle": "Gerder",
+    "ada": "122601",
+    "parsel": "113",
+    "pafta": "I29-C-03-B-2",
+    "mevkii": "İkiz",
+    "nitelik": "Tarla",
+    "alan_m2": 52850.96
+   }
+  }
+ ]
+}

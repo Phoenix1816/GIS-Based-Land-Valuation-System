@@ -1,0 +1,51 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       32.85867,
+       39.5916
+      ],
+      [
+       32.85864,
+       39.59183
+      ],
+      [
+       32.85713,
+       39.59157
+      ],
+      [
+       32.85728,
+       39.59123
+      ],
+      [
+       32.85869,
+       39.59148
+      ],
+      [
+       32.85867,
+       39.5916
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "tur": "parsel",
+    "il": "Ankara",
+    "ilce": "Gölbaşı",
+    "mahalle": "Ahiboz",
+    "ada": "116577",
+    "parsel": "51",
+    "pafta": "I29-C-18-A-1",
+    "mevkii": "Hüsüktepe",
+    "nitelik": "Tarla",
+    "alan_m2": 5032.99
+   }
+  }
+ ]
+}

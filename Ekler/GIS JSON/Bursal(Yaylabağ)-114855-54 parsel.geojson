@@ -1,0 +1,51 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       32.84352,
+       39.79988
+      ],
+      [
+       32.84362,
+       39.80036
+      ],
+      [
+       32.84341,
+       39.80038
+      ],
+      [
+       32.84329,
+       39.8004
+      ],
+      [
+       32.84319,
+       39.79992
+      ],
+      [
+       32.84352,
+       39.79988
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "tur": "parsel",
+    "il": "Ankara",
+    "ilce": "Gölbaşı",
+    "mahalle": "Bursal(Yaylabağ)",
+    "ada": "114855",
+    "parsel": "54",
+    "pafta": "",
+    "mevkii": "",
+    "nitelik": "Arsa",
+    "alan_m2": 1544
+   }
+  }
+ ]
+}

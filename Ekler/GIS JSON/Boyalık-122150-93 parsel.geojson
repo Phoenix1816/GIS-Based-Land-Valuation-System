@@ -1,0 +1,55 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       32.66424,
+       39.46322
+      ],
+      [
+       32.66462,
+       39.46324
+      ],
+      [
+       32.66458,
+       39.46351
+      ],
+      [
+       32.66449,
+       39.46365
+      ],
+      [
+       32.66385,
+       39.46351
+      ],
+      [
+       32.66388,
+       39.46323
+      ],
+      [
+       32.66424,
+       39.46322
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "tur": "parsel",
+    "il": "Ankara",
+    "ilce": "Gölbaşı",
+    "mahalle": "Boyalık",
+    "ada": "122150",
+    "parsel": "93",
+    "pafta": "J29-A-04-D-2",
+    "mevkii": "Cengerli",
+    "nitelik": "Bağ",
+    "alan_m2": 2473.13
+   }
+  }
+ ]
+}

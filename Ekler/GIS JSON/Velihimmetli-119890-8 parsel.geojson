@@ -1,0 +1,51 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       32.65705,
+       39.68754
+      ],
+      [
+       32.65698,
+       39.68759
+      ],
+      [
+       32.65678,
+       39.6876
+      ],
+      [
+       32.65677,
+       39.68721
+      ],
+      [
+       32.65704,
+       39.68721
+      ],
+      [
+       32.65705,
+       39.68754
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "tur": "parsel",
+    "il": "Ankara",
+    "ilce": "Gölbaşı",
+    "mahalle": "Velihimmetli",
+    "ada": "119890",
+    "parsel": "8",
+    "pafta": "",
+    "mevkii": "",
+    "nitelik": "Arsa",
+    "alan_m2": 941
+   }
+  }
+ ]
+}

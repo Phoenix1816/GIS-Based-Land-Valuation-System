@@ -1,0 +1,47 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       32.94964,
+       39.66559
+      ],
+      [
+       32.9491,
+       39.66557
+      ],
+      [
+       32.94911,
+       39.66503
+      ],
+      [
+       32.94967,
+       39.66504
+      ],
+      [
+       32.94964,
+       39.66559
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "tur": "parsel",
+    "il": "Ankara",
+    "ilce": "Gölbaşı",
+    "mahalle": "Karaali",
+    "ada": "120308",
+    "parsel": "1",
+    "pafta": "",
+    "mevkii": "",
+    "nitelik": "Arsa",
+    "alan_m2": 2828
+   }
+  }
+ ]
+}

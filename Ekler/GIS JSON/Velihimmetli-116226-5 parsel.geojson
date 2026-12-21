@@ -1,0 +1,55 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       32.64173,
+       39.71537
+      ],
+      [
+       32.64138,
+       39.71521
+      ],
+      [
+       32.64183,
+       39.71485
+      ],
+      [
+       32.64199,
+       39.71474
+      ],
+      [
+       32.64206,
+       39.71485
+      ],
+      [
+       32.64217,
+       39.71495
+      ],
+      [
+       32.64173,
+       39.71537
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "tur": "parsel",
+    "il": "Ankara",
+    "ilce": "Gölbaşı",
+    "mahalle": "Velihimmetli",
+    "ada": "116226",
+    "parsel": "5",
+    "pafta": "I29-D-03-C",
+    "mevkii": "Bağlar",
+    "nitelik": "Bağ",
+    "alan_m2": 2051.27
+   }
+  }
+ ]
+}

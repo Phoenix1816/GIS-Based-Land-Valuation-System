@@ -1,0 +1,47 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       32.82899,
+       39.63943
+      ],
+      [
+       32.82779,
+       39.63893
+      ],
+      [
+       32.82802,
+       39.63866
+      ],
+      [
+       32.82921,
+       39.63916
+      ],
+      [
+       32.82899,
+       39.63943
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "tur": "parsel",
+    "il": "Ankara",
+    "ilce": "Gölbaşı",
+    "mahalle": "Oğulbey",
+    "ada": "125721",
+    "parsel": "3",
+    "pafta": "",
+    "mevkii": "",
+    "nitelik": "Arsa",
+    "alan_m2": 4073
+   }
+  }
+ ]
+}

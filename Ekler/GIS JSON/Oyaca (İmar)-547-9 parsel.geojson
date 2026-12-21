@@ -1,0 +1,51 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       32.62899,
+       39.54192
+      ],
+      [
+       32.62904,
+       39.54198
+      ],
+      [
+       32.62902,
+       39.54217
+      ],
+      [
+       32.62877,
+       39.54215
+      ],
+      [
+       32.62881,
+       39.5419
+      ],
+      [
+       32.62899,
+       39.54192
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "tur": "parsel",
+    "il": "Ankara",
+    "ilce": "Gölbaşı",
+    "mahalle": "Oyaca (İmar)",
+    "ada": "547",
+    "parsel": "9",
+    "pafta": "",
+    "mevkii": "Kürtölen Kaya",
+    "nitelik": "Arsa",
+    "alan_m2": 552
+   }
+  }
+ ]
+}

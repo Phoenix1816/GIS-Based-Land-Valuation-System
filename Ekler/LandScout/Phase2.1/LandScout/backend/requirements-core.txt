@@ -1,0 +1,5 @@
+# Çekirdek (GIS olmadan da backend açılır; parsel çözümleme/içe aktarma 503 döner)
+fastapi>=0.115
+uvicorn>=0.30
+pydantic>=2.12
+python-multipart>=0.0.20

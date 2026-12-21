@@ -1,0 +1,47 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       32.82302,
+       39.45817
+      ],
+      [
+       32.82251,
+       39.45885
+      ],
+      [
+       32.82208,
+       39.4586
+      ],
+      [
+       32.82261,
+       39.45789
+      ],
+      [
+       32.82302,
+       39.45817
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "tur": "parsel",
+    "il": "Ankara",
+    "ilce": "Gölbaşı",
+    "mahalle": "Bezirhane",
+    "ada": "126151",
+    "parsel": "15",
+    "pafta": "J29-B-02-D",
+    "mevkii": "",
+    "nitelik": "Tarla",
+    "alan_m2": 4085.63
+   }
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       32.95215,
+       39.66288
+      ],
+      [
+       32.9521,
+       39.66323
+      ],
+      [
+       32.95206,
+       39.66326
+      ],
+      [
+       32.95171,
+       39.66325
+      ],
+      [
+       32.95176,
+       39.66287
+      ],
+      [
+       32.95215,
+       39.66288
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "tur": "parsel",
+    "il": "Ankara",
+    "ilce": "Gölbaşı",
+    "mahalle": "Karaali-İmar",
+    "ada": "183",
+    "parsel": "1",
+    "pafta": "",
+    "mevkii": "",
+    "nitelik": "Arsa",
+    "alan_m2": 1400
+   }
+  }
+ ]
+}

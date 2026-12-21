@@ -1,0 +1,43 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       32.64768,
+       39.67607
+      ],
+      [
+       32.64751,
+       39.6759
+      ],
+      [
+       32.64804,
+       39.676
+      ],
+      [
+       32.64768,
+       39.67607
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "tur": "parsel",
+    "il": "Ankara",
+    "ilce": "Gölbaşı",
+    "mahalle": "Velihimmetli",
+    "ada": "116326",
+    "parsel": "11",
+    "pafta": "I29-D-08-B",
+    "mevkii": "Deve Taşı",
+    "nitelik": "Tarla",
+    "alan_m2": 343.85
+   }
+  }
+ ]
+}

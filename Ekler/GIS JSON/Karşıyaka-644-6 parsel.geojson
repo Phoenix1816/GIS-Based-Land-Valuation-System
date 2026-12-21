@@ -1,0 +1,51 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       32.75754,
+       39.76478
+      ],
+      [
+       32.75766,
+       39.76481
+      ],
+      [
+       32.75782,
+       39.765
+      ],
+      [
+       32.75743,
+       39.76509
+      ],
+      [
+       32.75733,
+       39.76483
+      ],
+      [
+       32.75754,
+       39.76478
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "tur": "parsel",
+    "il": "Ankara",
+    "ilce": "Gölbaşı",
+    "mahalle": "Karşıyaka",
+    "ada": "644",
+    "parsel": "6",
+    "pafta": "",
+    "mevkii": "",
+    "nitelik": "Arsa",
+    "alan_m2": 902
+   }
+  }
+ ]
+}

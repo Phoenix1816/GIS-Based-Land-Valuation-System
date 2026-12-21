@@ -1,0 +1,51 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       32.88816,
+       39.41395
+      ],
+      [
+       32.88814,
+       39.41387
+      ],
+      [
+       32.88805,
+       39.41366
+      ],
+      [
+       32.89018,
+       39.41364
+      ],
+      [
+       32.89021,
+       39.41393
+      ],
+      [
+       32.88816,
+       39.41395
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "tur": "parsel",
+    "il": "Ankara",
+    "ilce": "Gölbaşı",
+    "mahalle": "Çimşit",
+    "ada": "125981",
+    "parsel": "25",
+    "pafta": "J29-B-08-C",
+    "mevkii": "",
+    "nitelik": "Tarla",
+    "alan_m2": 5771.31
+   }
+  }
+ ]
+}

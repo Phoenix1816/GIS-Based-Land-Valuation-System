@@ -1,0 +1,55 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       32.88182,
+       39.75221
+      ],
+      [
+       32.88176,
+       39.75209
+      ],
+      [
+       32.88246,
+       39.75209
+      ],
+      [
+       32.88292,
+       39.75202
+      ],
+      [
+       32.88288,
+       39.75222
+      ],
+      [
+       32.88235,
+       39.75223
+      ],
+      [
+       32.88182,
+       39.75221
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "tur": "parsel",
+    "il": "Ankara",
+    "ilce": "Gölbaşı",
+    "mahalle": "Gerder",
+    "ada": "122630",
+    "parsel": "31",
+    "pafta": "I29-B-23-C-4",
+    "mevkii": "Kavak Bayırı",
+    "nitelik": "Bağ",
+    "alan_m2": 1530.06
+   }
+  }
+ ]
+}

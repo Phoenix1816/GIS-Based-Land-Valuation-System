@@ -1,0 +1,59 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       32.60195,
+       39.55176
+      ],
+      [
+       32.60282,
+       39.55129
+      ],
+      [
+       32.60311,
+       39.552
+      ],
+      [
+       32.60299,
+       39.55205
+      ],
+      [
+       32.6014,
+       39.55199
+      ],
+      [
+       32.60111,
+       39.55191
+      ],
+      [
+       32.60124,
+       39.5517
+      ],
+      [
+       32.60195,
+       39.55176
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "tur": "parsel",
+    "il": "Ankara",
+    "ilce": "Gölbaşı",
+    "mahalle": "Oyaca",
+    "ada": "121534",
+    "parsel": "247",
+    "pafta": "I29-D-18-D-4",
+    "mevkii": "Sürtükkuyu",
+    "nitelik": "Tarla",
+    "alan_m2": 7281.44
+   }
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       32.76047,
+       39.71198
+      ],
+      [
+       32.75887,
+       39.71249
+      ],
+      [
+       32.7579,
+       39.71134
+      ],
+      [
+       32.75942,
+       39.71091
+      ],
+      [
+       32.76047,
+       39.71198
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "tur": "parsel",
+    "il": "Ankara",
+    "ilce": "Gölbaşı",
+    "mahalle": "Yavrucuk",
+    "ada": "125836",
+    "parsel": "24",
+    "pafta": "I29-C-01-D",
+    "mevkii": "",
+    "nitelik": "Tarla",
+    "alan_m2": 21136.26
+   }
+  }
+ ]
+}

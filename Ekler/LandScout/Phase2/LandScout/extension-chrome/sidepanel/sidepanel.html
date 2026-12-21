@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LandScout</title>
+  <link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><img src="../icons/icon32.png" alt="" width="22" height="22"><h1>LandScout</h1></div>
+    <span id="badge" class="badge">bağlantı yok</span>
+  </header>
+
+  <div id="banner" class="banner" hidden></div>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- A. Backend -->
+  <details class="card" id="secBackend" open>
+    <summary>A · Backend durumu</summary>
+    <div class="row">
+      <label class="grow">Adres <input id="backendUrl" value="http://127.0.0.1:8000" spellcheck="false"></label>
+    </div>
+    <div class="row">
+      <label class="grow">Belirteç (isteğe bağlı) <input id="backendToken" type="password" autocomplete="off" placeholder="LANDSCOUT_TOKEN ayarlıysa"></label>
+    </div>
+    <button id="checkBtn" class="btn">Bağlantıyı test et</button>
+    <dl id="healthInfo" class="kv"></dl>
+    <div id="gisWarn" class="note warn" hidden></div>
+    <details class="sub"><summary>Ham sağlık yanıtı (JSON)</summary><pre id="healthOut">Henüz test edilmedi.</pre></details>
+  </details>
+
+  <!-- B. İlan analizi -->
+  <details class="card" id="secListing" open>
+    <summary>B · İlan analizi</summary>
+    <button id="analyzeBtn" class="btn primary">Sayfayı analiz et</button>
+    <p class="hint">Yalnızca şu an açık olan sayfa, bu düğmeye basınca analiz edilir. Satıcı adı/telefon okunmaz.</p>
+    <div class="kv-inline"><span>Algılanan site:</span> <b id="siteName">—</b></div>
+    <div class="kv-inline small"><span>Adres:</span> <span id="pageUrl" class="url">—</span></div>
+    <div id="warnings" class="warnings"></div>
+    <div id="listingFields" class="fields"></div>
+    <div id="missingBox" class="note" hidden></div>
+    <details class="sub"><summary>Tanılama (adaptör)</summary>
+      <p class="hint">Hangi alanın nasıl bulunduğunu gösterir (değer içermez). Bir alan yanlış/eksikse bunu paylaşın.</p>
+      <pre id="diagOut">—</pre>
+      <button id="copyDiagBtn" class="btn small">Tanılamayı kopyala</button>
+    </details>
+  </details>
+
+  <!-- C. Kadastro -->
+  <details class="card" id="secCadastral" open>
+    <summary>C · Kadastro bilgisi</summary>
+    <div id="cadastralFields" class="fields"></div>
+    <label class="check"><input type="checkbox" id="sharedChk"> Hisseli / paylı tapu</label>
+    <button id="resolveBtn" class="btn primary">Parseli çöz</button>
+    <p class="hint">Yüklü yerel GeoJSON/Shapefile veri setlerinde mahalle + ada + parsel ile aranır. Resmî bir dış kadastro servisi bağlı değildir.</p>
+    <div id="candidates" class="candidates" hidden></div>
+  </details>
+
+  <!-- D. Konum -->
+  <details class="card" id="secGeo" open>
+    <summary>D · Konum ve geometri</summary>
+    <div id="resolveMsg" class="note" hidden></div>
+    <dl id="geoInfo" class="kv"></dl>
+    <div id="geoWarnings" class="warnings"></div>
+    <svg id="mapSvg" class="map" viewBox="0 0 300 200" role="img" aria-label="Parsel önizlemesi" hidden></svg>
+    <details class="sub"><summary>Elle koordinat gir (yedek)</summary>
+      <p class="hint">Kaynak doğrulaması yoktur; parsel merkezi ya da ölçülmüş konum olduğu iddia edilmez.</p>
+      <div class="row">
+        <label class="grow">Enlem <input id="manLat" inputmode="decimal" placeholder="41.0123456"></label>
+        <label class="grow">Boylam <input id="manLon" inputmode="decimal" placeholder="29.0123456"></label>
+      </div>
+      <button id="manualBtn" class="btn small">Elle girileni kullan</button>
+    </details>
+  </details>
+
+  <!-- E. Doğrulama -->
+  <details class="card" id="secValidation" open>
+    <summary>E · Doğrulama</summary>
+    <button id="validateBtn" class="btn">Yeniden doğrula</button>
+    <p class="hint">Durumlar bir güven yüzdesi değildir: alanın nereden ve nasıl elde edildiğini anlatır. Değerleri B/C bölümlerinde düzenleyebilirsiniz; düzenlenen alan “Kullanıcı girdisi” olarak kaydedilir.</p>
+    <table class="vtable"><thead><tr><th>Alan</th><th>Durum</th><th>Kaynak</th><th>Açıklama</th></tr></thead><tbody id="validationBody"></tbody></table>
+  </details>
+
+  <!-- F. İçe / dışa aktar -->
+  <details class="card" id="secIO">
+    <summary>F · İçe ve dışa aktarma</summary>
+    <h3>Parsel veri seti yükle (yerelde kalır)</h3>
+    <div class="row"><label class="grow">Ad (isteğe bağlı) <input id="dsName"></label></div>
+    <div class="row">
+      <label class="grow">CRS (gerekirse) <input id="dsCrs" placeholder="örn. EPSG:5254" spellcheck="false"></label>
+    </div>
+    <div class="row">
+      <label class="filebtn btn">GeoJSON seç<input type="file" id="geojsonFile" accept=".geojson,.json,application/geo+json,application/json" hidden></label>
+      <label class="filebtn btn">Shapefile ZIP seç<input type="file" id="shpFile" accept=".zip,application/zip" hidden></label>
+    </div>
+    <div id="fileChosen" class="hint">Dosya seçilmedi.</div>
+    <details class="sub"><summary>Gelişmiş (Shapefile)</summary>
+      <div class="row"><label class="grow">DBF kodlaması <input id="dsEncoding" placeholder="boş = otomatik (örn. cp1254)"></label></div>
+      <div class="row"><label class="grow">ZIP içindeki shapefile <input id="dsShpName" placeholder="birden fazlaysa ad"></label></div>
+    </details>
+    <div id="mappingBox" class="mapping" hidden></div>
+    <button id="importBtn" class="btn primary" disabled>İçe aktar</button>
+    <div id="importMsg" class="note" hidden></div>
+    <h3>Yüklü veri setleri</h3>
+    <div id="datasets" class="datasets"><span class="hint">—</span></div>
+
+    <h3>Dışa aktar</h3>
+    <div class="row wrap">
+      <button id="exportJsonBtn" class="btn small" disabled>JSON indir</button>
+      <button id="exportGeoBtn" class="btn small" disabled>GeoJSON indir</button>
+      <button id="copyCoordBtn" class="btn small" disabled>Koordinatı kopyala</button>
+    </div>
+  </details>
+
+  <!-- G. Kaydet -->
+  <details class="card" id="secSave" open>
+    <summary>G · Kaydet</summary>
+    <div id="dupBox" class="note warn" hidden></div>
+    <label class="grow">İnceleme notu (isteğe bağlı) <textarea id="reviewNotes" rows="2" maxlength="2000"></textarea></label>
+    <label class="check"><input type="checkbox" id="approveChk"> Yukarıdaki tüm verileri inceledim ve veritabanına kaydedilmesini onaylıyorum.</label>
+    <div class="row wrap">
+      <button id="saveBtn" class="btn primary" disabled>Onaylı ilanı kaydet</button>
+      <button id="saveDupBtn" class="btn" hidden>Yine de kaydet</button>
+    </div>
+    <p class="hint">Hiçbir veri otomatik kaydedilmez. Kayıt yalnızca bu onayla ve düğmeyle yapılır.</p>
+    <div id="saveMsg" class="note" hidden></div>
+  </details>
+
+  <script type="module" src="sidepanel.js"></script>
+</body>
+</html>

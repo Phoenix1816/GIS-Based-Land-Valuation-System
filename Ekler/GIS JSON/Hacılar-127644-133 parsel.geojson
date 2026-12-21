@@ -1,0 +1,47 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       32.70789,
+       39.76074
+      ],
+      [
+       32.70768,
+       39.76047
+      ],
+      [
+       32.70808,
+       39.7604
+      ],
+      [
+       32.7082,
+       39.76065
+      ],
+      [
+       32.70789,
+       39.76074
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "tur": "parsel",
+    "il": "Ankara",
+    "ilce": "Gölbaşı",
+    "mahalle": "Hacılar",
+    "ada": "127644",
+    "parsel": "133",
+    "pafta": "I29-A-25-D-4",
+    "mevkii": "",
+    "nitelik": "Bağ",
+    "alan_m2": 1002.72
+   }
+  }
+ ]
+}

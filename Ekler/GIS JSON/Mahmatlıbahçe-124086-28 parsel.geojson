@@ -1,0 +1,51 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       32.84734,
+       39.54065
+      ],
+      [
+       32.84676,
+       39.54088
+      ],
+      [
+       32.84631,
+       39.54105
+      ],
+      [
+       32.8448,
+       39.53978
+      ],
+      [
+       32.84563,
+       39.53921
+      ],
+      [
+       32.84734,
+       39.54065
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "tur": "parsel",
+    "il": "Ankara",
+    "ilce": "Gölbaşı",
+    "mahalle": "Mahmatlıbahçe",
+    "ada": "124086",
+    "parsel": "28",
+    "pafta": "I29-C-22-B-2-C",
+    "mevkii": "",
+    "nitelik": "Tarla",
+    "alan_m2": 19552.42
+   }
+  }
+ ]
+}

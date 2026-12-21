@@ -1,0 +1,47 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       32.78556,
+       39.79916
+      ],
+      [
+       32.78535,
+       39.79881
+      ],
+      [
+       32.78551,
+       39.79874
+      ],
+      [
+       32.78573,
+       39.79909
+      ],
+      [
+       32.78556,
+       39.79916
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "tur": "parsel",
+    "il": "Ankara",
+    "ilce": "Gölbaşı",
+    "mahalle": "Taşpınar",
+    "ada": "126342",
+    "parsel": "112",
+    "pafta": "I29-B-21-B",
+    "mevkii": "",
+    "nitelik": "Tarla",
+    "alan_m2": 683.01
+   }
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       32.75023,
+       39.72745
+      ],
+      [
+       32.75023,
+       39.72745
+      ],
+      [
+       32.74901,
+       39.72723
+      ],
+      [
+       32.74895,
+       39.72559
+      ],
+      [
+       32.75017,
+       39.72552
+      ],
+      [
+       32.75023,
+       39.72745
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "tur": "parsel",
+    "il": "Ankara",
+    "ilce": "Gölbaşı",
+    "mahalle": "Ballıkpınar",
+    "ada": "123909",
+    "parsel": "4",
+    "pafta": "I29-D-05-B",
+    "mevkii": "",
+    "nitelik": "Tarla",
+    "alan_m2": 20778.44
+   }
+  }
+ ]
+}

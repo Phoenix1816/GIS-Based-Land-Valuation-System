@@ -1,0 +1,59 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       32.91332,
+       39.53541
+      ],
+      [
+       32.91346,
+       39.53502
+      ],
+      [
+       32.91361,
+       39.53485
+      ],
+      [
+       32.91377,
+       39.53473
+      ],
+      [
+       32.91419,
+       39.53452
+      ],
+      [
+       32.91367,
+       39.5356
+      ],
+      [
+       32.91321,
+       39.5356
+      ],
+      [
+       32.91332,
+       39.53541
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "tur": "parsel",
+    "il": "Ankara",
+    "ilce": "Gölbaşı",
+    "mahalle": "Bağiçi",
+    "ada": "124472",
+    "parsel": "1",
+    "pafta": "I29-C-24-A",
+    "mevkii": "Kötütepe",
+    "nitelik": "Tarla",
+    "alan_m2": 4004.7
+   }
+  }
+ ]
+}
